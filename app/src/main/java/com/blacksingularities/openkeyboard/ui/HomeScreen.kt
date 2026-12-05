@@ -734,5 +734,17 @@ private fun About() {
                 .clickable { sys.openUrl("https://buycoffee.to/adamredzikowski") }
                 .padding(horizontal = 18.dp, vertical = 10.dp),
         )
+        Text(
+            "PayPal",
+            fontSize = 13.sp,
+            color = Color.White,
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier
+                .padding(top = 8.dp)
+                .clip(RoundedCornerShape(50))
+                .background(Color(0xFF0070BA))
+                .clickable { sys.openUrl("https://paypal.me/AdamRedzikowski") }
+                .padding(horizontal = 18.dp, vertical = 10.dp),
+        )
     }
 }
